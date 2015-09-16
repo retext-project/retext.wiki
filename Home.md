@@ -1,6 +1,8 @@
-Welcome to the ReText wiki!
+Welcome to the ReText wiki! Get started by reading the [[Frequently Asked Questions|FAQ]] page.
 
-Some pages that may be of interest:
+Other pages in this wiki:
 
+* [[Markdown extensions]] — describes how to enable and use additional Markdown features.
+* [[Math]] — describes how to use math formulas in Markdown with ReText.
 * [Configuration](https://github.com/retext-project/retext/blob/master/configuration.md) — describes the configuration file syntax, possible configuration options, and color scheme files.
 * [[Export Extensions]] — describes how to use the Export Extensions feature.
