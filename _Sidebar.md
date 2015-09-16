@@ -1,5 +1,13 @@
-Documentation shipped with ReText:
+Pages in this wiki:
 
-[Configuration](https://github.com/retext-project/retext/blob/master/configuration.md)  
-[Changelog](https://github.com/retext-project/retext/blob/master/changelog.md)  
-[README file](https://github.com/retext-project/retext/blob/master/README.md)
+* [[Home]]
+* [[FAQ]]
+* [[Markdown syntax extensions|Markdown extensions]]
+* [[Math formulas|Math]]
+* [[Export extensions]]
+
+Documentation in git repository:
+
+* [Configuration](https://github.com/retext-project/retext/blob/master/configuration.md)  
+* [Changelog](https://github.com/retext-project/retext/blob/master/changelog.md)  
+* [README file](https://github.com/retext-project/retext/blob/master/README.md)
