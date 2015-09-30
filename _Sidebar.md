@@ -1,6 +1,7 @@
 Pages in this wiki:
 
 * [[Home]]
+* [[Installing ReText]]
 * [[FAQ]]
 * [[Markdown syntax extensions|Markdown extensions]]
 * [[Math formulas|Math]]
