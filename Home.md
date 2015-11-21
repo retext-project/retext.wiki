@@ -6,4 +6,4 @@ Other pages in this wiki:
 * [[Math]] — describes how to use math formulas in Markdown with ReText.
 * [Configuration](https://github.com/retext-project/retext/blob/master/configuration.md) — describes the configuration file syntax, possible configuration options, and color scheme files.
 * [[Export Extensions]] — describes how to use the Export Extensions feature.
-* [[Table editing mode]] — Table editing mode keeps the table cell borders in your input document nicely aligned while you modify the text in the table's cells
+* [[Table editing mode]] — this mode keeps the table cell borders in your input document nicely aligned while you modify the text in the table's cells.
