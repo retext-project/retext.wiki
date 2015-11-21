@@ -6,6 +6,7 @@ Pages in this wiki:
 * [[Markdown syntax extensions|Markdown extensions]]
 * [[Math formulas|Math]]
 * [[Export extensions]]
+* [[Table editing mode]]
 
 Documentation in git repository:
 
