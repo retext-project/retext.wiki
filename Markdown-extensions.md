@@ -4,16 +4,16 @@ ReText supports [Python-Markdown extensions](http://pythonhosted.org/Markdown/ex
 
 ## Enabling extensions for a particular document
 
-The easiest way to enable additional extensions is listing their names (with options, if needed) in the first line of a document. For example:
+The easiest way to enable additional extensions is listing their names (with options, if needed) in the first line of a document. For built-in extensions, you can use their short names (just `foo` instead of `markdown.extensions.foo`). For example:
 
     <!-- Required extensions: sane_lists, headerid(level=3) -->
 
 ## Enabling extensions globally
 
 - If you want some extensions applied to all documents in a directory, list them in `markdown-extensions.txt` file in that directory.
-- If you want some extensions applied to _all_ documents, list them in `$HOME/.config/markdown-extensions.txt` file.
+- If you want some extensions applied to _all_ documents, list them in `$HOME/.config/markdown-extensions.txt` file. You can also use the “Markdown extensions” field in the Preferences dialog to edit that file.
 
-In `markdown-extensions.txt`, extensions should be specfied one on its own line, for example:
+In `markdown-extensions.txt`, extensions should be specified one on its own line, for example:
 
     sane_lists
     headerid(level=3)
