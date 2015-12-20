@@ -1,5 +1,7 @@
 Export Extensions were introduced in ReText 3.0 and allow you to add your own export functions to ReText.
 
+These extensions work without needing to save the original file — ReText will write a temporary file in original markup or in HTML, depending on what arguments you specify in the command.
+
 ## The specification
 
 #### Basics
