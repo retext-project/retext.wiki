@@ -27,18 +27,6 @@ Yes, you can do this in Markdown mode by using `"page-break-before: always"` sty
 
 You should enable `attr_list` Markdown extension before using this (see [[Markdown extensions]] page for details).
 
-### Why doesn't ReText display title of my reStructuredText document?
-When you put a header in the beginning of the file, it's considered as document title, so it won't be displayed. But if you export your document to PDF/HTML, this will be displayed as a title.
-
-According to [the specification](http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html#document):
-
-> A lone top-level section title can be treated as the document title. Similarly, a lone second-level section title immediately after the "document title" can become the document subtitle. The rest of the sections are then lifted up a level or two. See the DocTitle transform for details.
-
-To work around this issue, put this to your docutils configuration file (i.e. `~/.docutils`):
-
-    [standalone reader]
-    doctitle_xform = false
-
 ### I want to translate ReText into my language.
 Anyone is welcome to translate ReText!
 There are two ways to do this. The first way is via [Transifex web interface](https://www.transifex.net/projects/p/ReText/).
