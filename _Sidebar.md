@@ -7,6 +7,7 @@ Pages in this wiki:
 * [[Math formulas|Math]]
 * [[Export extensions]]
 * [[Table editing mode]]
+* [[FakeVim mode]]
 
 Documentation in git repository:
 
