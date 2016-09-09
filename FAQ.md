@@ -27,9 +27,13 @@ Yes, you can do this in Markdown mode by using `"page-break-before: always"` sty
 
 You should enable `attr_list` Markdown extension before using this (see [[Markdown extensions]] page for details).
 
+### Can I use synchronized scrolling?
+
+Synchronized scrolling is currently only supported for Markdown. To use it, you need to enable the WebKit renderer (by checking the “Edit → Use WebKit renderer” menu item).
+
 ### I want to translate ReText into my language.
 Anyone is welcome to translate ReText!
-There are two ways to do this. The first way is via [Transifex web interface](https://www.transifex.net/projects/p/ReText/).
+There are two ways to do this. The first way is via [Transifex web interface](https://www.transifex.com/mitya57/ReText/).
 
 Alternatively, you can translate the `.ts` files manually using Qt Linguist. Here are the instructions:
 * Install Qt and PyQt development tools (On Debian-based systems, you will need packages `qttools5-dev-tools` and `pyqt5-dev-tools`)
