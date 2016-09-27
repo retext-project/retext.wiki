@@ -40,5 +40,5 @@ Alternatively, you can translate the `.ts` files manually using Qt Linguist. Her
 * Clone the repository from GitHub
 * Run `pylupdate5 ReText/*.py -ts retext_LANG.ts` (replace `LANG` with code of your language, i.e. `retext_fr.ts` or `retext_pt_BR.ts`)
 * Open the generated `.ts` file with Qt Linguist and make the translation (you can read the [one minute guide](http://doc.qt.io/qt-5/linguist-translators.html) first)
-* [Create an issue](https://github.com/retext-project/retext/issues/new) and attach the `.ts` file there so that we can include it to ReText source code tree
+* [Upload that file to GitHub](https://github.com/retext-project/retext/upload/master/locale) and create a pull request (or commit that file to `locale/` directory using Git)
 * Until then, you can compile the translation into a `.qm` file via Qt Linguist and use it.
