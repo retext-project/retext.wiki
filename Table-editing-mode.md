@@ -37,3 +37,9 @@ Table mode does this for you. If you turn it on and a cell is made wider because
 ```
 
 Of course this feature will only help you if you are using a monospaced font in the editor. The editor font can be changed from the Edit menu.
+
+Pressing <kbd>Enter</kbd> in the table editing mode will create a new row,
+and pressing <kbd>Shift</kbd>+<kbd>Enter</kbd> will in addition insert a separator line
+(useful in reStructuredText and for separating the headers from the body in Markdown).
+
+You can enable the Table editing mode from the Edit menu.
