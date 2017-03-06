@@ -21,6 +21,8 @@ For example, on Debian or Ubuntu, run:
 
 *Note: these systems are in no way officially supported. Use ReText there at your own risk.*
 
+On Windows, you must install the 32 bit version of Python 3. Trying to install ReText for the 64 bit version will fail with the message, "ImportError: The 'enchant' C library was not found. Please install it via your OS package manager, or use a pre-built binary wheel from PyPI." This error occurs because [no 64 bit version has yet been created for the 'enchant' library](https://github.com/rfk/pyenchant/issues/42) as of September 2016.
+
 The `pip install ReText` command will automatically download and extract the [icon pack](https://sourceforge.net/projects/retext/files/Icons/).
 If something went wrong and there are no icons, please download the latest version and extract it manually into the `icons` directory.
 
