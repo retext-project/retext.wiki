@@ -18,12 +18,14 @@ You can, see [PyMarkups documentation](http://pythonhosted.org/Markups/custom_ma
 Yes, see [[Math]] page for details.
 
 ### Can I use page breaks in Markdown?
-Yes, you can do this in Markdown mode by using `"page-break-before: always"` style. Example:
+Yes, you can do this in Markdown mode by using `"page-break-before: always"` style. The page breaks will be in effect when printing or exporting to PDF. Example:
 
     Some text here.
-    
+
     Another page starts here.
     {: style="page-break-before: always" }
+
+    Add an empty line before starting the next paragraph.
 
 You should enable `attr_list` Markdown extension before using this (see [[Markdown extensions]] page for details).
 
