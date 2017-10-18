@@ -17,6 +17,8 @@ For example, on Debian or Ubuntu, run:
 
     # apt install retext
 
+Note that the version provided by the distro isn't necessarily the latest version provided here.
+
 ## For users of Windows and macOS
 
 *Note: these systems are in no way officially supported. Use ReText there at your own risk.*
