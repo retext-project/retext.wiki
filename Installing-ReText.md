@@ -3,7 +3,11 @@
 Usually, all you have to do to install ReText, is:
 
  1. Install [Python 3](https://www.python.org/).
- 2. Run this command:
+ 2. Install `pip` for python3:
+
+        $ sudo apt install python3-pip
+
+ 3. Run this command:
 
         $ python3 -m pip install ReText --user
 
