@@ -6,7 +6,7 @@ You need to compile it from source using the following procedure:
 
     On Debian-based systems, use this command:
 
-        # apt install pyqt5-dev python3-sip-dev qt5-qmake
+        # apt install pyqt5-dev python3-sip-dev qtbase5-dev
 
 - Then, clone the repository:
 
