@@ -21,7 +21,7 @@ You need to compile it from source using the following procedure:
 - Build FakeVim Python bindings
 
       $ cd python
-      $ python3 ./configure.py
+      $ QT_SELECT=5 python3 ./configure.py
       $ QT_SELECT=5 qmake
       $ make
 
