@@ -33,6 +33,10 @@ You should enable `attr_list` Markdown extension before using this (see [[Markdo
 
 Synchronized scrolling is currently only supported for Markdown. To use it, you need to enable the WebKit renderer (by checking the “Edit → Use WebKit renderer” menu item).
 
+### Is there a dark theme?
+
+There is a way to make ReText look nice with Breeze Dark, see [this comment](https://github.com/retext-project/retext/issues/255#issuecomment-281764875).
+
 ### I want to translate ReText into my language.
 Anyone is welcome to translate ReText!
 There are two ways to do this. The first way is via [Transifex web interface](https://www.transifex.com/mitya57/ReText/).
