@@ -27,8 +27,6 @@ Note that the version provided by the distro isn't necessarily the latest versio
 
 *Note: these systems are in no way officially supported. Use ReText there at your own risk.*
 
-On Windows, you must install the 32 bit version of Python 3. Trying to install ReText for the 64 bit version will fail with the message, "ImportError: The 'enchant' C library was not found. Please install it via your OS package manager, or use a pre-built binary wheel from PyPI." This error occurs because [no 64 bit version has yet been created for the 'enchant' library](https://github.com/rfk/pyenchant/issues/42) as of September 2016.
-
-On Windows, that command will also install a `retext.bat` file to make it easier to run ReText.
+On Windows, pip will also install a `retext.bat` file to make it easier to run ReText.
 
 There is also an unofficial [portable app](https://portableapps.com/node/56132) available for Windows.
