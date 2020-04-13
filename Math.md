@@ -16,7 +16,7 @@ Math in ReText will work only when using WebKit renderer. To enable it, use “E
 
 ## Math syntax
 
-MathJax supports most of the standard LaTeX syntax, as well as some AMS extensions. See [MathJax TeX and LaTeX support](http://docs.mathjax.org/en/latest/tex.html) page for details.
+MathJax supports most of the standard LaTeX syntax, as well as some AMS extensions. See [MathJax TeX and LaTeX support](http://docs.mathjax.org/en/latest/input/tex/index.html) page for details.
 
 [This](https://en.wikibooks.org/wiki/LaTeX/Mathematics) and [this](https://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics) Wikibooks articles provide a great overview of LaTeX mathematical syntax.
 
