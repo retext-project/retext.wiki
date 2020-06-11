@@ -29,7 +29,7 @@ Inline math                   | Standalone math
 
 To enable the `$...$` delimiter, add `mathjax` to your list of extensions. See [[Markdown extensions]] page for details on how to enable extensions.
 
-You can also use `\begin...\end` experssions:
+You can also use `\begin...\end` expressions:
 
 ```tex
 \begin{equation}
