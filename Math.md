@@ -4,7 +4,7 @@ This page describes using of math formulas with ReText.
 
 In Debian-based systems (such as Ubuntu or Mint), all you should do is
 
-    sudo apt-get install libjs-mathjax
+    sudo apt install libjs-mathjax
 
 On systems where MathJax is not packaged, you can download it from [GitHub](https://github.com/mathjax/MathJax) and extract to `/usr/share/javascript/mathjax` directory.
 
