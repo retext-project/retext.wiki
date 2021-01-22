@@ -23,6 +23,11 @@ For example, on Debian or Ubuntu, run:
 
 Note that the version provided by the distro isn't necessarily the latest version provided here.
 
+
+To run:   
+```
+retext
+```
 ## For users of Windows and macOS
 
 *Note: these systems are in no way officially supported. Use ReText there at your own risk.*
