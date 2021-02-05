@@ -10,9 +10,10 @@ On systems where MathJax is not packaged, you can download it from [GitHub](http
 
 If ReText can't find MathJax, it will fall back to using the online version, for which you should have an Internet connection.
 
-## Enabling WebKit mode
+## Enabling WebKit or WebEngine renderer
 
-Math in ReText will work only when using WebKit renderer. To enable it, use “Edit → Use WebKit renderer” menu.
+Math in ReText will work only when using WebKit or WebEngine (Chromium) renderer.
+You can enable one of them from Edit menu, e.g. “Edit → Use WebKit renderer”.
 
 ## Math syntax
 
@@ -27,7 +28,8 @@ Inline math                   | Standalone math
 `$...$` (disabled by default) | `$$...$$`
 `\(...\)`                     | `\[...\]`
 
-To enable the `$...$` delimiter, add `mathjax` to your list of extensions. See [[Markdown extensions]] page for details on how to enable extensions.
+To enable the `$...$` delimiter, add `mdx_math(enable_dollar_delimiter=1)` to your list of extensions.
+See [[Markdown extensions]] page for details on how to enable extensions.
 
 You can also use `\begin...\end` expressions:
 
