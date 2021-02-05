@@ -11,7 +11,9 @@ Usually, all you have to do to install ReText, is:
 
         $ python3 -m pip install ReText --user
 
-(The `--user` argument is needed for local installations, drop it and run the command as a superuser if you want to install ReText system-wide).
+    The `--user` argument is needed for local installations, drop it and run the command as a superuser if you want to install ReText system-wide.
+
+ReText should be available in your desktop’s menu (because it ships a `.desktop` file), but you can also simply run `retext` to launch it.
 
 ## For users of Linux distributions
 
@@ -23,11 +25,6 @@ For example, on Debian or Ubuntu, run:
 
 Note that the version provided by the distro isn't necessarily the latest version provided here.
 
-
-To run:   
-```
-retext
-```
 ## For users of Windows and macOS
 
 *Note: these systems are in no way officially supported. Use ReText there at your own risk.*
