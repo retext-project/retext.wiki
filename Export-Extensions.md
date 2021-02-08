@@ -56,7 +56,7 @@ This extension will use pandoc to export a Markdown file to RTF
 [Desktop Entry]
 Name=Export to RTF
 Name[ru]=Экспорт в RTF
-Exec=/usr/bin/pandoc -f markdown -t rtf -o %of %if
+Exec=/usr/bin/pandoc -f markdown -t rtf --standalone -o %of %if
 X-ReText-FileFilter=RTF Files (*.rtf)
 X-ReText-DefaultExtension=.rtf
 ```
