@@ -15,12 +15,13 @@ Export extensions take Markdown, reStructuredText or HTML files as input file.
 #### Structure of the file
 
 Here's a basic file structure:
-
-    [Desktop entry]
-    # First line is optional
-    Key1=Value1
-    Key2=Value2
-    ...
+```ini
+[Desktop Entry]
+# First line is optional
+Key1=Value1
+Key2=Value2
+...
+```
 
 #### Supported keys
 
@@ -51,10 +52,11 @@ Argument | Replaced with
 #### Example of extension
 
 This extension will use pandoc to export a Markdown file to RTF
-
-    [Desktop Entry]
-    Name=Export to RTF
-    Name[ru]=Экспорт в RTF
-    Exec=/usr/bin/pandoc -f markdown -t rtf -o %of %if
-    X-ReText-FileFilter=RTF Files (*.rtf)
-    X-ReText-DefaultExtension=.rtf
+```ini
+[Desktop Entry]
+Name=Export to RTF
+Name[ru]=Экспорт в RTF
+Exec=/usr/bin/pandoc -f markdown -t rtf -o %of %if
+X-ReText-FileFilter=RTF Files (*.rtf)
+X-ReText-DefaultExtension=.rtf
+```
