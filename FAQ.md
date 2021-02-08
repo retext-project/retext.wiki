@@ -9,10 +9,10 @@ Markdown is a text markup language which allows you to create documents of all t
 
 You may also want to have a look at [odt2txt](https://code.google.com/p/bungeni-portal/source/browse/bungeni.main/trunk/bungeni/ui/utils/odt2txt.py) or [odt2pandoc](https://gist.github.com/dsanson/1230498) scripts that convert ODT files to Markdown files.
 
-reStructuredText is another popular markup language. Some links: [website](http://docutils.sourceforge.net/rst.html), [quick reference](http://docutils.sourceforge.net/docs/user/rst/quickref.html), [example document](http://docutils.sourceforge.net/docs/user/rst/quickstart.txt), [cheat sheet](http://docutils.sourceforge.net/docs/user/rst/cheatsheet.txt), and [online renderer](http://www.tele3.cz/jbar/rest/rest.html).
+reStructuredText is another popular markup language. Some links: [website](https://docutils.sourceforge.io/rst.html), [quick reference](https://docutils.sourceforge.io/docs/user/rst/quickref.html), [example document](https://docutils.sourceforge.io/docs/user/rst/quickstart.txt), [cheat sheet](https://docutils.sourceforge.io/docs/user/rst/cheatsheet.txt), and [online renderer](http://rst.ninjs.org).
 
 ### Can I use other markup languages?
-You can, see [PyMarkups documentation](http://pythonhosted.org/Markups/custom_markups.html) for details.
+You can, see [PyMarkups documentation](https://pymarkups.readthedocs.io/en/latest/custom_markups.html) for details.
 
 ### Can I use math formulas in Markdown?
 Yes, see [[Math]] page for details.
@@ -45,6 +45,6 @@ Alternatively, you can translate the `.ts` files manually using Qt Linguist. Her
 * Install Qt and PyQt development tools (On Debian-based systems, you will need packages `qttools5-dev-tools` and `pyqt5-dev-tools`)
 * Clone the repository from GitHub
 * Run `pylupdate5 ReText/*.py -ts retext_LANG.ts` (replace `LANG` with code of your language, i.e. `retext_fr.ts` or `retext_pt_BR.ts`)
-* Open the generated `.ts` file with Qt Linguist and make the translation (you can read the [one minute guide](http://doc.qt.io/qt-5/linguist-translators.html) first)
+* Open the generated `.ts` file with Qt Linguist and make the translation (you can read the [one minute guide](https://doc.qt.io/qt-5/linguist-translators.html) first)
 * [Upload that file to GitHub](https://github.com/retext-project/retext/upload/master/locale) and create a pull request (or commit that file to `locale/` directory using Git)
 * Until then, you can compile the translation into a `.qm` file via Qt Linguist and use it.

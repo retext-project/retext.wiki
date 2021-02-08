@@ -8,7 +8,7 @@ These extensions work without needing to save the original file — ReText will 
 
 An export extension is a desktop-file located in `RETEXT_PREFIX/share/retext/export-extensions`, currently supported prefixes are `/usr` and `~/.local`. Export extension file should have a `.desktop` extension.
 
-It is possible to write extensions that are compatible with the [Desktop Entry Specification](http://standards.freedesktop.org/desktop-entry-spec/latest/).
+It is possible to write extensions that are compatible with the [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/).
 
 Export extensions take Markdown, reStructuredText or HTML files as input file.
 
@@ -36,7 +36,7 @@ Key                    | Description
 `Icon`                 | Name of the icon in the icon theme
 `Exec`                 | Absolute path to command being executed, with some arguments (see section below)
 `MimeType`             | When set, the extension will be enabled with a certain file type. Use `text/x-{retext-}markdown`, `text/x-{retext-}rst` or `text/html` here.
-`FileFilter`           | Used in save dialog, should be in form of [QFileDialog](http://doc.qt.io/qt-5/qfiledialog.html) file filter (example: `Filter 1 (*.ext11 *.ext12);;Filter 2 (*.ext2)`)
+`FileFilter`           | Used in save dialog, should be in form of [QFileDialog](https://doc.qt.io/qt-5/qfiledialog.html) file filter (example: `Filter 1 (*.ext11 *.ext12);;Filter 2 (*.ext2)`)
 `DefaultExtension`     | Default extension that dialog will append to the file (example: `.ext`)
 
 #### Command arguments
