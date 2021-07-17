@@ -1,6 +1,6 @@
 ReText supports [Python-Markdown extensions](https://python-markdown.github.io/extensions/).
 
-[Extra extension set](https://python-markdown.github.io/extensions/extra/) is enabled by default. [[Math]] extension is enabled and can be used with the WebKit renderer. You can disable Extra and Math by adding `remove_extra` to the extensions list.
+[Extra extension set](https://python-markdown.github.io/extensions/extra/) is enabled by default. [[Math]] extension is enabled and can be used with the WebKit or WebEngine renderer. You can disable Extra and Math by adding `remove_extra` to the extensions list.
 
 ## Enabling extensions for a particular document
 
