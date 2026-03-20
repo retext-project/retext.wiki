@@ -40,3 +40,5 @@ For third-party extensions, specify their full name that can be imported from Py
 All known third-party extensions are listed in [Python-Markdown wiki](https://github.com/waylan/Python-Markdown/wiki/Third-Party-Extensions).
 
 If you want to get an experience similar to [GitHub Flavored Markdown](https://github.github.com/gfm/), take a look at the PyMdown Extensions’ [GitHub-ish Configuration](https://facelessuser.github.io/pymdown-extensions/faq/#github-ish-configurations) (see [#369](https://github.com/retext-project/retext/issues/369#issuecomment-390983311) for details on how to enable it).
+
+For [Mermaid](https://mermaid.ai/open-source/) charts and diagrams, you can use [`markdown_mermaid`](https://pypi.org/project/markdown-mermaid/) extension (see [#681](https://github.com/retext-project/retext/issues/681#issuecomment-4092077129) for details).
