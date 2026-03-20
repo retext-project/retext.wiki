@@ -11,6 +11,6 @@ Pages in this wiki:
 
 Documentation in git repository:
 
-* [Configuration](https://github.com/retext-project/retext/blob/master/configuration.md)  
-* [Changelog](https://github.com/retext-project/retext/blob/master/changelog.md)  
+* [Configuration](https://github.com/retext-project/retext/blob/master/configuration.md)
+* [Changelog](https://github.com/retext-project/retext/blob/master/changelog.md)
 * [README file](https://github.com/retext-project/retext/blob/master/README.md)
