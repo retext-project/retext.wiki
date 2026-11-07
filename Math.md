@@ -10,10 +10,10 @@ On systems where MathJax is not packaged, you can download it from [GitHub](http
 
 If ReText can't find MathJax, it will fall back to using the online version, for which you should have an Internet connection.
 
-## Enabling WebKit or WebEngine renderer
+## Enabling WebEngine renderer
 
-Math in ReText will work only when using WebKit or WebEngine (Chromium) renderer.
-You can enable one of them from Edit menu, e.g. “Edit → Use WebKit renderer”.
+Math in ReText will work only when using the WebEngine (Chromium) renderer.
+You can enable it from Edit menu.
 
 ## Math syntax
 

@@ -31,7 +31,7 @@ You should enable `attr_list` Markdown extension before using this (see [[Markdo
 
 ### Can I use synchronized scrolling?
 
-Synchronized scrolling is currently only supported for Markdown. To use it, you need to enable the WebKit or WebEngine renderer (by checking the corresponding item in the “Edit” menu).
+Synchronized scrolling is currently only supported for Markdown and reStructuredText. To use it, you need to enable the WebEngine renderer from the “Edit” menu.
 
 ### Is there a dark theme?
 
